@@ -203,6 +203,10 @@ class Voicemail extends Modules {
 		if (!$this->settings) {
 			return null;
 		}
+		$errors = $this->validate($id);
+		if ($errors['hasError']) {
+			return $errors;
+		}
 
 		$tabcontent = array();
 
@@ -560,8 +564,12 @@ class Voicemail extends Modules {
 			case 'moveToFolderBulk':
 				$moveStatus = [];
 				$formData = json_decode($_POST['data'], true);
-				foreach ($formData as $key => $data) {
-					$ext          = basename($data['ext']);
+				foreach ((array)$formData as $key => $data) {
+					$ext = basename($data['ext'] ?? '');
+					if (!$this->_checkExtension($ext)) {
+						$moveStatus[] = false;
+						continue;
+					}
 					$msg          = basename($data['msg'] ?? '');
 					$folder       = basename($data['folder'] ?? '');
 					$moveStatus[] = $this->UCP->FreePBX->Voicemail->moveMessageByExtensionFolder($msg, $ext, $folder);
@@ -571,8 +579,12 @@ class Voicemail extends Modules {
 			case 'deleteBulk':
 				$deleteStatus = [];
 				$formData = json_decode($_POST['data'], true);
-				foreach ($formData as $key => $data) {
-					$ext            = basename($data['ext']);
+				foreach ((array)$formData as $key => $data) {
+					$ext = basename($data['ext'] ?? '');
+					if (!$this->_checkExtension($ext)) {
+						$deleteStatus[] = false;
+						continue;
+					}
 					$msg            = basename($data['msg'] ?? '');
 					$deleteStatus[] = $this->UCP->FreePBX->Voicemail->deleteMessageByID($msg, $ext);
 				}
