@@ -882,7 +882,7 @@ msgstr ""
 msgid "File Format"
 msgstr ""
 
-#: ucp/Voicemail.class.php:375
+#: ucp/Voicemail.class.php:379
 msgid "File does not exist"
 msgstr ""
 
@@ -919,7 +919,7 @@ msgstr ""
 msgid "For the directory, you can override the intro file if you want"
 msgstr ""
 
-#: ucp/Voicemail.class.php:699
+#: ucp/Voicemail.class.php:711
 msgid "Forbidden"
 msgstr ""
 
@@ -1002,7 +1002,7 @@ msgstr ""
 msgid "Go To Operator"
 msgstr ""
 
-#: ucp/Voicemail.class.php:211
+#: ucp/Voicemail.class.php:215
 msgid "Greetings"
 msgstr ""
 
@@ -1248,7 +1248,7 @@ msgstr ""
 msgid "Invalid Password"
 msgstr ""
 
-#: ucp/Voicemail.class.php:408 ucp/Voicemail.class.php:442
+#: ucp/Voicemail.class.php:412 ucp/Voicemail.class.php:446
 msgid "Invalid Recipient"
 msgstr ""
 
@@ -1526,7 +1526,7 @@ msgstr ""
 msgid "None"
 msgstr ""
 
-#: ucp/Voicemail.class.php:718
+#: ucp/Voicemail.class.php:730
 msgid "Not Found"
 msgstr ""
 
@@ -2456,15 +2456,15 @@ msgstr ""
 msgid "Unknown"
 msgstr ""
 
-#: ucp/Voicemail.class.php:653
+#: ucp/Voicemail.class.php:665
 msgid "Unknown Error"
 msgstr ""
 
-#: ucp/Voicemail.class.php:604
+#: ucp/Voicemail.class.php:616
 msgid "Unsupported file format"
 msgstr ""
 
-#: ucp/Voicemail.class.php:628 ucp/assets/js/global.js:470
+#: ucp/Voicemail.class.php:640 ucp/assets/js/global.js:470
 msgid "Unsupported file type"
 msgstr ""
 
@@ -2544,7 +2544,7 @@ msgstr ""
 msgid "VM Options"
 msgstr ""
 
-#: ucp/Voicemail.class.php:421
+#: ucp/Voicemail.class.php:425
 msgid "VMAIL"
 msgstr ""
 
@@ -2572,7 +2572,7 @@ msgstr ""
 
 #: Voicemail.class.php:894 Voicemail.class.php:2901 functions.inc.php:505
 #: install.php:8 ucp/Voicemail.class.php:65 ucp/Voicemail.class.php:180
-#: ucp/Voicemail.class.php:232 views/header.php:2 voicemail.i18n.php:4
+#: ucp/Voicemail.class.php:236 views/header.php:2 voicemail.i18n.php:4
 msgid "Voicemail"
 msgstr ""
 
@@ -2604,7 +2604,7 @@ msgstr ""
 msgid "Voicemail Instructions:"
 msgstr ""
 
-#: ucp/Voicemail.class.php:421
+#: ucp/Voicemail.class.php:425
 msgid "Voicemail Message"
 msgstr ""
 
@@ -2642,7 +2642,7 @@ msgstr ""
 msgid "Voicemail Recording Gain"
 msgstr ""
 
-#: ucp/Voicemail.class.php:199
+#: ucp/Voicemail.class.php:203
 msgid "Voicemail Settings"
 msgstr ""
 
@@ -2668,7 +2668,7 @@ msgstr ""
 msgid "Voicemail is not enabled for this extension."
 msgstr ""
 
-#: ucp/Voicemail.class.php:598 ucp/Voicemail.class.php:642
+#: ucp/Voicemail.class.php:610 ucp/Voicemail.class.php:654
 #, php-format
 msgid "Voicemail not moved to %s"
 msgstr ""
@@ -2677,7 +2677,7 @@ msgstr ""
 msgid "Voicemail notification"
 msgstr ""
 
-#: ucp/Voicemail.class.php:647
+#: ucp/Voicemail.class.php:659
 #, php-format
 msgid "Voicemail was empty: %s"
 msgstr ""
