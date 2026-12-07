@@ -1506,6 +1506,7 @@ class Voicemail extends FreePBX_Helpers implements BMO {
 	 * @param int $extension The voicemail extension
 	 */
 	public function getMessagesByExtension($extension) {
+		$out = ['messages' => [], 'total' => 0];
 		if(!empty($this->messageCache)) {
 			return $this->messageCache;
 		}
