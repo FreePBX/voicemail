@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-06 07:24-0400\n"
+"POT-Creation-Date: 2026-12-14 01:57-0500\n"
 "PO-Revision-Date: 2018-02-16 16:12+0200\n"
 "Last-Translator: Nils <Nils@heckenkamp.info>\n"
 "Language-Team: German <http://weblate.freepbx.org/projects/freepbx/voicemail/"
@@ -21,7 +21,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2.4\n"
 
-#: Voicemail.class.php:2341
+#: Voicemail.class.php:2342
 msgid " Don't leave single period on end of line by itself."
 msgstr " Keinen einzelnen Punkt am Ende einer Zeile alleine stehen lassen."
 
@@ -138,11 +138,11 @@ msgstr ""
 msgid "A variable to be substituted (see below for supported variable values)"
 msgstr "Eine zu ersetzende Variable (unterstützte Variablenwerte siehe unten)"
 
-#: Voicemail.class.php:2319
+#: Voicemail.class.php:2320
 msgid "ADSI Security Lock Code"
 msgstr "ADSI-Sicherheitssperrcode"
 
-#: Voicemail.class.php:2312
+#: Voicemail.class.php:2313
 msgid "ADSI feature descriptor"
 msgstr "ADSI-Funktionsbeschreibung"
 
@@ -198,7 +198,7 @@ msgstr ""
 "AUSSCHLIESSLICH per E-Mail erhalten möchten: Hinweis: 'Voicemail löschen' "
 "wird als gleichwertige Option zur Echtzeitkonfiguration angeboten."
 
-#: Voicemail.class.php:2187
+#: Voicemail.class.php:2188
 msgid ""
 "After notification, the voicemail is deleted from the server. [per-mailbox "
 "only] This is intended for use with users who wish to receive their "
@@ -228,7 +228,7 @@ msgstr "Zulässiges Voicemail-Playback"
 msgid "Allow Voicemail Settings"
 msgstr "Zulässige Voicemail-Einstellungen"
 
-#: Voicemail.class.php:2211
+#: Voicemail.class.php:2212
 msgid ""
 "Allow sender to hit 0 before/after/during leaving a voicemail to reach an "
 "operator"
@@ -236,7 +236,7 @@ msgstr ""
 "Absender erlauben, 0 zu drücken, bevor/nachdem/während er eine "
 "Sprachnachricht an den Betreiber hinterlässt"
 
-#: Voicemail.class.php:2219
+#: Voicemail.class.php:2220
 msgid "Allow sender to review/rerecord their message before saving it"
 msgstr ""
 "Absender erlauben, die Nachricht anzuhören/neu aufzunehmen, bevor sie "
@@ -250,7 +250,7 @@ msgstr ""
 "Absender erlauben, die Nachricht anzuhören/neu aufzunehmen, bevor sie "
 "gespeichert wird [Standardmäßig AUS]"
 
-#: Voicemail.class.php:2251
+#: Voicemail.class.php:2252
 msgid ""
 "Allow the user to compose and send a voicemail while inside VoiceMailMain() "
 "[option 5 from mailbox's advanced menu]. If set to 'no', option 5 will not "
@@ -283,7 +283,7 @@ msgstr ""
 msgid "Asterisk language code"
 msgstr "Asterisk Sprachcode"
 
-#: Voicemail.class.php:2406
+#: Voicemail.class.php:2407
 msgid "Attach Voicemail"
 msgstr "Sprachmitteilung hinzufügen"
 
@@ -332,31 +332,31 @@ msgstr ""
 msgid "CID"
 msgstr "CID"
 
-#: Voicemail.class.php:2725
+#: Voicemail.class.php:2726
 msgid "CID Internal Context"
 msgstr "CID Interner Kontext"
 
-#: Voicemail.class.php:2142 page.voicemail.php:321
+#: Voicemail.class.php:2143 page.voicemail.php:321
 msgid "Call me number. Can be used from within ARI."
 msgstr "'Call me'-Nummer. Kann von ARI aus verwendet werden."
 
-#: Voicemail.class.php:2141 page.voicemail.php:525
+#: Voicemail.class.php:2142 page.voicemail.php:525
 msgid "Call-Me Number"
 msgstr "Call-me-Nummer"
 
-#: Voicemail.class.php:2718
+#: Voicemail.class.php:2719
 msgid "Callback Context"
 msgstr "Rückruf-Kontext"
 
-#: Voicemail.class.php:2029
+#: Voicemail.class.php:2030
 msgid "Character Set"
 msgstr "Zeichensatz"
 
-#: Voicemail.class.php:2615
+#: Voicemail.class.php:2616
 msgid "Close Timeout"
 msgstr "Zeitüberschreitung schließen"
 
-#: Voicemail.class.php:2726 page.voicemail.php:217
+#: Voicemail.class.php:2727 page.voicemail.php:217
 msgid "Comma separated list of internal contexts to use caller ID."
 msgstr ""
 "Kommagetrennte Liste interner Kontexte für die Verwendung der Anrufer-ID."
@@ -366,7 +366,7 @@ msgid "Command specified runs after a user changes his password."
 msgstr ""
 "Der angegebene Befehl läuft nach der Änderung des Passworts eines Benutzers."
 
-#: Voicemail.class.php:2072
+#: Voicemail.class.php:2073
 msgid ""
 "Command specified runs after a user changes their password. The arguments "
 "passed to the application are: [context] [mailbox] [newpassword] Note: This "
@@ -377,7 +377,7 @@ msgstr ""
 "[kontext] [mailbox] [newpassword] Hinweis: Hierdurch wird auch die voicemail."
 "conf-Datei aktualisiert"
 
-#: Voicemail.class.php:2079
+#: Voicemail.class.php:2080
 msgid ""
 "Command specified runs before a user changes their password and can be used "
 "to impose security restrictions on voicemail password. The arguments passed "
@@ -394,7 +394,7 @@ msgstr ""
 "Wenn das Passwort zu schwach sein sollte, muss der Skript UNGÜTLIG an stdout "
 "schicken. "
 
-#: Voicemail.class.php:2711
+#: Voicemail.class.php:2712
 msgid "Context Config"
 msgstr "Kontextkonfig"
 
@@ -402,7 +402,7 @@ msgstr "Kontextkonfig"
 msgid "Context for the voice mail Voicemail"
 msgstr ""
 
-#: Voicemail.class.php:2719 page.voicemail.php:215 page.voicemail.php:294
+#: Voicemail.class.php:2720 page.voicemail.php:215 page.voicemail.php:294
 msgid ""
 "Context to call back from; if not listed, calling the sender back will not "
 "be permitted."
@@ -410,14 +410,14 @@ msgstr ""
 "Kontext, von dem aus zurückgerufen wird; falls nicht aufgeführt, ist es "
 "nicht erlaubt, den Absender zurückzurufen."
 
-#: Voicemail.class.php:2740 page.voicemail.php:224 page.voicemail.php:299
+#: Voicemail.class.php:2741 page.voicemail.php:224 page.voicemail.php:299
 msgid ""
 "Context to check for handling * or 0 calls to operator. \"Operator Context\""
 msgstr ""
 "Kontext, der geprüft werden muss, um * oder 0 Anrufe an den Bediener zu "
 "handhaben. \"Bedienerkontext\""
 
-#: Voicemail.class.php:2733 page.voicemail.php:218 page.voicemail.php:296
+#: Voicemail.class.php:2734 page.voicemail.php:218 page.voicemail.php:296
 msgid ""
 "Context to dial out from [option 4 from the advanced menu] if not listed, "
 "dialing out will not be permitted."
@@ -445,7 +445,7 @@ msgstr "Voicemail-Treffer erstellen"
 msgid "Create/enable a voicemail account"
 msgstr ""
 
-#: Voicemail.class.php:2243
+#: Voicemail.class.php:2244
 msgid ""
 "Current default behavior is to search only the default context if one is not "
 "specified.  The older behavior was to search all contexts. This option "
@@ -462,8 +462,8 @@ msgstr ""
 "unmöglich, zu wissen, welche Mailbox aufgerufen werden soll, wenn eine "
 "angefordert wird."
 
-#: Voicemail.class.php:2100 Voicemail.class.php:2107 Voicemail.class.php:2114
-#: Voicemail.class.php:2121 Voicemail.class.php:2128 page.voicemail.php:245
+#: Voicemail.class.php:2101 Voicemail.class.php:2108 Voicemail.class.php:2115
+#: Voicemail.class.php:2122 Voicemail.class.php:2129 page.voicemail.php:245
 msgid "Customize the key that fast-forwards message playback"
 msgstr ""
 "Legen Sie die Taste fest, mit der die Nachrichtenwiedergabe vorgespult wird"
@@ -490,7 +490,7 @@ msgid "Customize the key that stops message playback"
 msgstr ""
 "Legen Sie die Taste fest, mit der die Nachrichtenwiedergabe gestoppt wird"
 
-#: Voicemail.class.php:2692
+#: Voicemail.class.php:2693
 msgid ""
 "Customize which sound file is used instead of the default prompt that says "
 "\"Please try again.\""
@@ -498,7 +498,7 @@ msgstr ""
 "Legen Sie fest, welcher Ton anstelle der standardmäßigen Aufforderung "
 "\"Bitte erneut versuchen.\" verwendet wird"
 
-#: Voicemail.class.php:2657 page.voicemail.php:284
+#: Voicemail.class.php:2658 page.voicemail.php:284
 msgid ""
 "Customize which sound file is used instead of the default prompt that says: "
 "\"Please enter your new password followed by the pound key.\""
@@ -507,7 +507,7 @@ msgstr ""
 "\"Bitte geben Sie Ihr neues Passwort ein und schließen Sie mit der Raute-"
 "Taste ab.\" verwendet werden soll"
 
-#: Voicemail.class.php:2678 page.voicemail.php:287
+#: Voicemail.class.php:2679 page.voicemail.php:287
 msgid ""
 "Customize which sound file is used instead of the default prompt that says: "
 "\"Please re-enter your password followed by the pound key\""
@@ -526,7 +526,7 @@ msgstr ""
 "\"Das von Ihnen eingegebene und erneut eingegebene Passwort stimmen nicht "
 "überein. Bitte erneut versuchen.\" verwendet werden soll"
 
-#: Voicemail.class.php:2650
+#: Voicemail.class.php:2651
 msgid ""
 "Customize which sound file is used instead of the default prompt that says: "
 "\"The passwords you entered and re-entered did not match. Please try again.\""
@@ -535,7 +535,7 @@ msgstr ""
 "\"Bitte geben Sie Ihr neues Passwort ein und schließen Sie mit der Raute-"
 "Taste ab.\" verwendet werden soll"
 
-#: Voicemail.class.php:2664 page.voicemail.php:285
+#: Voicemail.class.php:2665 page.voicemail.php:285
 msgid ""
 "Customize which sound file is used instead of the default prompt that says: "
 "\"Your password has been changed.\""
@@ -543,7 +543,7 @@ msgstr ""
 "Legen Sie fest, welche Tondatei anstelle der standardmäßigen Aufforderung "
 "\"Ihr Passwort wurde geändert.\" verwendet werden soll"
 
-#: Voicemail.class.php:2671 page.voicemail.php:286
+#: Voicemail.class.php:2672 page.voicemail.php:286
 msgid ""
 "Customize which sound file is used instead of the default prompt that says: "
 "\"password\""
@@ -551,7 +551,7 @@ msgstr ""
 "Legen Sie fest, welche Tondatei anstelle der standardmäßigen Aufforderung "
 "\"Passwort.\" verwendet werden soll"
 
-#: Voicemail.class.php:2685
+#: Voicemail.class.php:2686
 msgid ""
 "Customize which sound file is used instead of the default prompt that "
 "says: ..."
@@ -559,7 +559,7 @@ msgstr ""
 "Legen Sie fest, welche Tondatei anstelle der standardmäßigen Aufforderung "
 "\"...\" verwendet werden soll ..."
 
-#: Voicemail.class.php:2699
+#: Voicemail.class.php:2700
 msgid ""
 "Customize which sound file is used when the user times out while recording a "
 "prepend message instead of the default prompt that says \"then press pound\""
@@ -620,7 +620,7 @@ msgstr "Temporäre Begrüßungen löschen"
 msgid "Delete Unavailible Greeting"
 msgstr "Nicht verfügbare Begrüßungen löschen"
 
-#: Voicemail.class.php:2186 functions.inc.php:562 page.voicemail.php:524
+#: Voicemail.class.php:2187 functions.inc.php:562 page.voicemail.php:524
 #: ucp/views/vmsettings.php:42
 msgid "Delete Voicemail"
 msgstr "Voicemail löschen"
@@ -662,7 +662,7 @@ msgstr "Gerät"
 msgid "Dial Voicemail"
 msgstr "Voicemail anrufen"
 
-#: Voicemail.class.php:2732
+#: Voicemail.class.php:2733
 msgid "Dialout Context"
 msgstr "Auswähl-Kontext"
 
@@ -682,7 +682,7 @@ msgstr "Direkte Wählvorwahl"
 msgid "Direct Media Recording is Unsupported in your Broswer!"
 msgstr "Direkte Medienaufzeichnung wird von Ihrem Browser nicht unterstützt!"
 
-#: Voicemail.class.php:2705
+#: Voicemail.class.php:2706
 msgid "Directory Intro"
 msgstr "Verzeichniseinleitung"
 
@@ -745,7 +745,7 @@ msgstr "Zu sich selbst ziehen ist nicht zulässig"
 msgid "Duration"
 msgstr "Dauer"
 
-#: Voicemail.class.php:2043 functions.inc.php:547 page.voicemail.php:519
+#: Voicemail.class.php:2044 functions.inc.php:547 page.voicemail.php:519
 #: ucp/views/vmsettings.php:11
 msgid "Email Address"
 msgstr "E-Mail-Adresse"
@@ -754,23 +754,23 @@ msgstr "E-Mail-Adresse"
 msgid "Email Attachment"
 msgstr "E-Mail-Anhang"
 
-#: Voicemail.class.php:2340
+#: Voicemail.class.php:2341
 msgid "Email Body"
 msgstr "E-Mail-Körper"
 
-#: Voicemail.class.php:2325
+#: Voicemail.class.php:2326
 msgid "Email Config"
 msgstr "E-Mail-Konfig"
 
-#: Voicemail.class.php:2354
+#: Voicemail.class.php:2355
 msgid "Email Date Format"
 msgstr "E-Mail-Datumsformat"
 
-#: Voicemail.class.php:2347
+#: Voicemail.class.php:2348
 msgid "Email From String"
 msgstr "E-Mail von String"
 
-#: Voicemail.class.php:2332
+#: Voicemail.class.php:2333
 msgid "Email Subject"
 msgstr "E-Mail-Betreff"
 
@@ -798,7 +798,7 @@ msgstr ""
 "Lautstärke beim Versand einer Voicemail hinzugefügt werden muss. HINWEIS: "
 "SOX muss installiert sein, damit diese Funktion aktiviert werden kann."
 
-#: Voicemail.class.php:2149
+#: Voicemail.class.php:2150
 msgid ""
 "Emails bearing the Voicemail may arrive in a volume too quiet to be heard. "
 "This parameter allows you to specify how much gain to add to the message "
@@ -814,7 +814,7 @@ msgstr ""
 msgid "Enable"
 msgstr "Aktivieren"
 
-#: Voicemail.class.php:2290 Voicemail.class.php:2291
+#: Voicemail.class.php:2291 Voicemail.class.php:2292
 msgid "Enable SMDI notification"
 msgstr "SMDI-Benachrichtigung aktivieren"
 
@@ -893,7 +893,7 @@ msgstr ""
 msgid "Enabled"
 msgstr "Aktiviert"
 
-#: Voicemail.class.php:2457 page.voicemail.php:256
+#: Voicemail.class.php:2458 page.voicemail.php:256
 msgid "Enforce minimum password length"
 msgstr "Mindestpasswortlänge erzwingen"
 
@@ -930,7 +930,7 @@ msgstr ""
 "Die unten stehenden Einträge werden im Ist-Zustand in die Voicemail-"
 "Konfiguration eingefügt."
 
-#: Voicemail.class.php:2178
+#: Voicemail.class.php:2179
 msgid "Envelope Playback"
 msgstr "Envelope-Wiedergabe"
 
@@ -946,7 +946,7 @@ msgstr ""
 "Diese Einstellung wirkt sich nicht auf den Betrieb der Envelope-Option im "
 "fortgeschrittenen Voicemail-Menü aus."
 
-#: Voicemail.class.php:1536
+#: Voicemail.class.php:1537
 #, php-format
 msgid "Error Processing %s. Reason: %s"
 msgstr "Fehler bei der Bearbeitung %s. Grund: %s"
@@ -963,7 +963,7 @@ msgstr ""
 msgid "Exclude VM Recordings?"
 msgstr ""
 
-#: Voicemail.class.php:2739
+#: Voicemail.class.php:2740
 msgid "Exit Context"
 msgstr "Kontext verlassen"
 
@@ -979,27 +979,27 @@ msgstr "Nebenstelle"
 msgid "Extension does not exists."
 msgstr ""
 
-#: Voicemail.class.php:2057
+#: Voicemail.class.php:2058
 msgid "External Notify"
 msgstr "Externe Meldung"
 
-#: Voicemail.class.php:2064
+#: Voicemail.class.php:2065
 msgid "External Password"
 msgstr "Externes Passwort"
 
-#: Voicemail.class.php:2071
+#: Voicemail.class.php:2072
 msgid "External Password Notify"
 msgstr "Externe Passwortmeldung"
 
-#: Voicemail.class.php:2078
+#: Voicemail.class.php:2079
 msgid "External Password Verification Script"
 msgstr "Externer Passwortprüfungsskript"
 
-#: Voicemail.class.php:2058 Voicemail.class.php:2163 page.voicemail.php:226
+#: Voicemail.class.php:2059 Voicemail.class.php:2164 page.voicemail.php:226
 msgid "External Voicemail notify application."
 msgstr "Externe Voicemail-Meldungsanwendung."
 
-#: Voicemail.class.php:2065
+#: Voicemail.class.php:2066
 msgid ""
 "External password changing command (overrides 'External Password Notify'). "
 "The arguments passed to the application are: [context] [mailbox] "
@@ -1031,15 +1031,15 @@ msgstr "Löschen von vmbox: %s@%s fehlgeschlagen"
 msgid "Family"
 msgstr "Familie"
 
-#: Voicemail.class.php:2099
+#: Voicemail.class.php:2100
 msgid "Fast-Foward Keys"
 msgstr "Vorspultasten"
 
-#: Voicemail.class.php:2085 Voicemail.class.php:2092
+#: Voicemail.class.php:2086 Voicemail.class.php:2093
 msgid "File Format"
 msgstr "Dateiformat"
 
-#: ucp/Voicemail.class.php:388
+#: ucp/Voicemail.class.php:392
 msgid "File does not exist"
 msgstr "Datei existiert nicht"
 
@@ -1077,20 +1077,20 @@ msgstr ""
 "Zum Beispiel wird der Zeitpunkt, zu dem eine Nachricht hinterlassen wurde, "
 "bei der Wiedergabe der Nachricht gemäß der Zeitzone des Benutzers angesagt."
 
-#: Voicemail.class.php:2706
+#: Voicemail.class.php:2707
 msgid "For the directory, you can override the intro file if you want"
 msgstr ""
 "Für das Verzeichnis können Sie die Intro-Datei überschreiben, falls gewünscht"
 
-#: ucp/Voicemail.class.php:712
+#: ucp/Voicemail.class.php:724
 msgid "Forbidden"
 msgstr "Verboten"
 
-#: Voicemail.class.php:2202
+#: Voicemail.class.php:2203
 msgid "Force Greetings"
 msgstr "Begrüßungen erzwingen"
 
-#: Voicemail.class.php:2194
+#: Voicemail.class.php:2195
 msgid "Force Name"
 msgstr "Name erzwingen"
 
@@ -1103,7 +1103,7 @@ msgstr ""
 "anhand des Passworts bestimmt, das mit der Mailbox-Nummer übereinstimmt.  "
 "Standard ist \"Ja\"."
 
-#: Voicemail.class.php:2195
+#: Voicemail.class.php:2196
 msgid ""
 "Force a new user to record their name. A new user is determined by the "
 "password being the same as the mailbox number. Default is 'Yes'"
@@ -1129,7 +1129,7 @@ msgstr ""
 "Verwendung des IMAP-Speichers für Voicemail nur das erste angegebene Format "
 "verwendet wird."
 
-#: Voicemail.class.php:2086
+#: Voicemail.class.php:2087
 msgid ""
 "Formats for writing Voicemail. Note that when using IMAP storage for "
 "Voicemail, only the first format specified will be used."
@@ -1151,7 +1151,7 @@ msgstr "Voicemail weiterleiten"
 msgid "Friends"
 msgstr "Freunde"
 
-#: Voicemail.class.php:2348 Voicemail.class.php:2377 page.voicemail.php:233
+#: Voicemail.class.php:2349 Voicemail.class.php:2378 page.voicemail.php:233
 msgid "From: string for email"
 msgstr "Von: String für E-Mail"
 
@@ -1163,7 +1163,7 @@ msgstr "Von: String an Pager gesendet."
 msgid "GB"
 msgstr "GB"
 
-#: Voicemail.class.php:2015
+#: Voicemail.class.php:2016
 msgid "General"
 msgstr "Allgemein"
 
@@ -1179,19 +1179,19 @@ msgstr "Allgemeine Nutzung"
 msgid "Go To Operator"
 msgstr "Zum Bediener gehen"
 
-#: ucp/Voicemail.class.php:224
+#: ucp/Voicemail.class.php:228
 msgid "Greetings"
 msgstr "Begrüßungen"
 
-#: Voicemail.class.php:2600
+#: Voicemail.class.php:2601
 msgid "Greetings folder"
 msgstr "Begrüßungsordner"
 
-#: Voicemail.class.php:2274
+#: Voicemail.class.php:2275
 msgid "Hide From Directory"
 msgstr "Vor Verzeichnis verbergen"
 
-#: Voicemail.class.php:2275
+#: Voicemail.class.php:2276
 msgid "Hide this mailbox from the directory produced by app_directory"
 msgstr ""
 "Diese Mailbox vor dem von app_directory produzierten Verzeichnis verbergen"
@@ -1227,7 +1227,7 @@ msgstr ""
 "Wie viele Millisekunden beim Vor- oder Zurückspulen während der "
 "Nachrichtenwiedergabe vor- bzw. zurückgespult wird"
 
-#: Voicemail.class.php:2497 Voicemail.class.php:2505
+#: Voicemail.class.php:2498 Voicemail.class.php:2506
 msgid ""
 "How many milliseconds to skip forward/back when rew/ff in message playback "
 "(in milliseconds)"
@@ -1235,43 +1235,43 @@ msgstr ""
 "Wie viele Millisekunden beim Vor- oder Zurückspulen während der "
 "Nachrichtenwiedergabe vor- bzw. zurückgespult wird (in Millisekunden)"
 
-#: Voicemail.class.php:2473
+#: Voicemail.class.php:2474
 msgid "How many seconds of silence before we end the recording."
 msgstr ""
 
-#: Voicemail.class.php:2551
+#: Voicemail.class.php:2552
 msgid "IMAP Auth User"
 msgstr "IMAP Benutzerauthentifizierung"
 
-#: Voicemail.class.php:2558
+#: Voicemail.class.php:2559
 msgid "IMAP Auth User Password"
 msgstr "IMAP-Benutzerauthentifizierungspasswort"
 
-#: Voicemail.class.php:2579
+#: Voicemail.class.php:2580
 msgid "IMAP Flags"
 msgstr "IMAP-Markierungen"
 
-#: Voicemail.class.php:2586
+#: Voicemail.class.php:2587
 msgid "IMAP Folder"
 msgstr "IMAP-Ordner"
 
-#: Voicemail.class.php:2608
+#: Voicemail.class.php:2609
 msgid "IMAP Greetings"
 msgstr "IMAP-Begrüßungen"
 
-#: Voicemail.class.php:2593
+#: Voicemail.class.php:2594
 msgid "IMAP Parent Folder"
 msgstr "Übergeordneter IMAP-Ordner"
 
-#: Voicemail.class.php:2572 functions.inc.php:570
+#: Voicemail.class.php:2573 functions.inc.php:570
 msgid "IMAP Password"
 msgstr "IMAP-Passwort"
 
-#: Voicemail.class.php:2530
+#: Voicemail.class.php:2531
 msgid "IMAP Storage"
 msgstr "IMAP-Speicher"
 
-#: Voicemail.class.php:2565
+#: Voicemail.class.php:2566
 msgid "IMAP User"
 msgstr "IMAP-Benutzer"
 
@@ -1287,7 +1287,7 @@ msgstr "IMAP-Voicemail-Ordner."
 msgid "IMAP password."
 msgstr "IMAP-Passwort."
 
-#: Voicemail.class.php:2537 Voicemail.class.php:2538 page.voicemail.php:243
+#: Voicemail.class.php:2538 Voicemail.class.php:2539 page.voicemail.php:243
 msgid "IMAP server address."
 msgstr "IMAP-Serveradresse."
 
@@ -1295,15 +1295,15 @@ msgstr "IMAP-Serveradresse."
 msgid "IMAP server flags."
 msgstr "IMAP-Servermarkierungen."
 
-#: Voicemail.class.php:2559 page.voicemail.php:212
+#: Voicemail.class.php:2560 page.voicemail.php:212
 msgid "IMAP server master password."
 msgstr "IMAP-Server Master-Passwort."
 
-#: Voicemail.class.php:2552 page.voicemail.php:213
+#: Voicemail.class.php:2553 page.voicemail.php:213
 msgid "IMAP server master username."
 msgstr "IMAP-Server Master-Benutzername."
 
-#: Voicemail.class.php:2544 Voicemail.class.php:2545 page.voicemail.php:241
+#: Voicemail.class.php:2545 Voicemail.class.php:2546 page.voicemail.php:241
 msgid "IMAP server port."
 msgstr "IMAP-Server-Port."
 
@@ -1315,7 +1315,7 @@ msgstr "IMAP-Benutzer."
 msgid "INBOX"
 msgstr "POSTEINGANG"
 
-#: Voicemail.class.php:2601
+#: Voicemail.class.php:2602
 msgid ""
 "If IMAP Greetings is Yes, then specify which folder to store your greetings "
 "in. If you do not specify a folder, then INBOX will be used"
@@ -1341,7 +1341,7 @@ msgstr ""
 "erfordern, sind Web-Schnittstellen zu Voicemail oder ein E-Mail-Client im "
 "Falle der Nutzung des IMAP-Speichers."
 
-#: Voicemail.class.php:2171
+#: Voicemail.class.php:2172
 msgid ""
 "If mailboxes are changed anywhere outside of app_voicemail, then this option "
 "must be enabled for MWI to work. This enables polling mailboxes for "
@@ -1456,7 +1456,7 @@ msgstr ""
 "Begrüßung über IMAP gespeichert werden soll. Falls nicht, werden die "
 "Begrüßungen so gespeichert, als wäre der IMAP-Speicher nicht aktiviert"
 
-#: Voicemail.class.php:2609
+#: Voicemail.class.php:2610
 msgid ""
 "If using IMAP storage, specify whether Voicemail greetings should be stored "
 "via IMAP. If not set, then greetings are stored as if IMAP storage were not "
@@ -1488,11 +1488,11 @@ msgstr ""
 msgid "Invalid Action"
 msgstr "Ungültige Aktion"
 
-#: Voicemail.class.php:2684
+#: Voicemail.class.php:2685
 msgid "Invalid Password"
 msgstr "Ungültiges Passwort"
 
-#: ucp/Voicemail.class.php:421 ucp/Voicemail.class.php:455
+#: ucp/Voicemail.class.php:425 ucp/Voicemail.class.php:459
 msgid "Invalid Recipient"
 msgstr "Ungültiger Empfänger"
 
@@ -1500,11 +1500,11 @@ msgstr "Ungültiger Empfänger"
 msgid "KB"
 msgstr "KB"
 
-#: Voicemail.class.php:2413
+#: Voicemail.class.php:2414
 msgid "Language"
 msgstr "Sprache"
 
-#: Voicemail.class.php:2414
+#: Voicemail.class.php:2415
 msgid "Language code for voicemail"
 msgstr "Sprachcode für Voicemail"
 
@@ -1523,7 +1523,7 @@ msgstr ""
 "ansonsten reduzieren Sie dies, wenn Sie der Meinung sind, dass Ihre Anlage "
 "nicht reagiert"
 
-#: Voicemail.class.php:2426
+#: Voicemail.class.php:2427
 msgid "Limits"
 msgstr "Einschränkungen"
 
@@ -1547,7 +1547,7 @@ msgstr "Datenformatkonfiguration für Voicemail-Benachrichtigungen laden."
 msgid "MB"
 msgstr "MB"
 
-#: Voicemail.class.php:2420
+#: Voicemail.class.php:2421
 msgid "Mail Command"
 msgstr "Mail-Befehl"
 
@@ -1564,31 +1564,31 @@ msgstr "Mailbox darf nicht leer sein"
 msgid "Mailbox is not in the proper format [%s]"
 msgstr "Mailbox hat nicht das richtige Format [%s]"
 
-#: Voicemail.class.php:2440
+#: Voicemail.class.php:2441
 msgid "Max Failed Logins"
 msgstr "Maximale Anzahl fehlgeschlagener Anmeldeversuche"
 
-#: Voicemail.class.php:2433
+#: Voicemail.class.php:2434
 msgid "Max Greeting Length (Seconds)"
 msgstr "Maximale Begrüßungslänge (Sekunden)"
 
-#: Voicemail.class.php:2464
+#: Voicemail.class.php:2465
 msgid "Max Message Length (Seconds)"
 msgstr "Maximale Nachrichtenlänge (Sekunden)"
 
-#: Voicemail.class.php:2472
+#: Voicemail.class.php:2473
 msgid "Max Message Silence (Seconds)"
 msgstr ""
 
-#: Voicemail.class.php:2448
+#: Voicemail.class.php:2449
 msgid "Max Messages"
 msgstr "Maximale Anzahl an Nachrichten"
 
-#: Voicemail.class.php:2050
+#: Voicemail.class.php:2051
 msgid "Max Number of Deleted Messages"
 msgstr "Maximale Anzahl gelöschte Nachrichten"
 
-#: Voicemail.class.php:2441 page.voicemail.php:252
+#: Voicemail.class.php:2442 page.voicemail.php:252
 msgid "Max failed login attempts."
 msgstr "Maximale Anzahl fehlgeschlagener Anmeldeversuche."
 
@@ -1596,7 +1596,7 @@ msgstr "Maximale Anzahl fehlgeschlagener Anmeldeversuche."
 msgid "Max message greeting length."
 msgstr "Maximale Nachrichtenbegrüßungslänge."
 
-#: Voicemail.class.php:2434
+#: Voicemail.class.php:2435
 msgid "Max message greeting length. (in seconds)"
 msgstr "Maximale Nachrichtenbegrüßungslänge. (in Sekunden)"
 
@@ -1605,7 +1605,7 @@ msgstr "Maximale Nachrichtenbegrüßungslänge. (in Sekunden)"
 msgid "Max message time length."
 msgstr "Maximale Nachrichtendauer."
 
-#: Voicemail.class.php:2465
+#: Voicemail.class.php:2466
 msgid ""
 "Maximum length of a voicemail message in seconds for the message to be kept. "
 "The default is 300 (in seconds)."
@@ -1620,7 +1620,7 @@ msgstr ""
 "wird ein Standardwert (100) verwendet.  Der maximale Wert für diese Option "
 "ist 9999."
 
-#: Voicemail.class.php:2449
+#: Voicemail.class.php:2450
 msgid ""
 "Maximum number of messages per folder. If not specified, a default value "
 "(100) is used. Maximum value for this option is 9999."
@@ -1645,7 +1645,7 @@ msgstr "Nachrichten in Posteingängen"
 msgid "Messages in other folders"
 msgstr "Nachrichten in anderen Ordnern"
 
-#: Voicemail.class.php:2488
+#: Voicemail.class.php:2489
 msgid "Min Message Length (Seconds)"
 msgstr "Minimale Nachrichtendauer (in Sekunden)"
 
@@ -1658,11 +1658,11 @@ msgstr ""
 "Anzahl an Sekunden sein, ansonsten erhalten Sie möglicherweise leere "
 "Nachrichten."
 
-#: Voicemail.class.php:2456
+#: Voicemail.class.php:2457
 msgid "Minimum Password"
 msgstr "Minimum Passwort"
 
-#: Voicemail.class.php:2489
+#: Voicemail.class.php:2490
 msgid ""
 "Minimum length of a voicemail message in seconds for the message to be kept. "
 "(in seconds)."
@@ -1686,7 +1686,7 @@ msgstr "Monatsname (Januar, Februar, ...)"
 msgid "Move"
 msgstr "Verschieben"
 
-#: Voicemail.class.php:2282
+#: Voicemail.class.php:2283
 msgid "Move Heard"
 msgstr "Gehörte Nachrichten verschieben"
 
@@ -1694,7 +1694,7 @@ msgstr "Gehörte Nachrichten verschieben"
 msgid "Move Voicemail"
 msgstr "Voicemail verschieben"
 
-#: Voicemail.class.php:2283
+#: Voicemail.class.php:2284
 msgid ""
 "Move heard messages to the 'Old' folder automagically.  Defaults to Yes."
 msgstr ""
@@ -1731,7 +1731,7 @@ msgstr ""
 msgid "Name of Voicemail account"
 msgstr "Name des Voicemail-Kontos"
 
-#: Voicemail.class.php:2022 Voicemail.class.php:2023 page.voicemail.php:309
+#: Voicemail.class.php:2023 Voicemail.class.php:2024 page.voicemail.php:309
 msgid "Name of account/user"
 msgstr "Name des Kontos/Benutzers"
 
@@ -1739,7 +1739,7 @@ msgstr "Name des Kontos/Benutzers"
 msgid "New Name"
 msgstr "Neuer Name"
 
-#: Voicemail.class.php:2656
+#: Voicemail.class.php:2657
 msgid "New Password"
 msgstr "Neues Passwort"
 
@@ -1747,17 +1747,17 @@ msgstr "Neues Passwort"
 msgid "New Timezone Definition"
 msgstr "Neue Zeitzonendefinition"
 
-#: Voicemail.class.php:2298
+#: Voicemail.class.php:2299
 msgid "Next after command"
 msgstr "Als nächstes nach Befehl"
 
-#: Voicemail.class.php:2168 Voicemail.class.php:2176 Voicemail.class.php:2184
-#: Voicemail.class.php:2192 Voicemail.class.php:2200 Voicemail.class.php:2208
-#: Voicemail.class.php:2216 Voicemail.class.php:2224 Voicemail.class.php:2232
-#: Voicemail.class.php:2240 Voicemail.class.php:2248 Voicemail.class.php:2256
-#: Voicemail.class.php:2264 Voicemail.class.php:2272 Voicemail.class.php:2280
-#: Voicemail.class.php:2288 Voicemail.class.php:2296 Voicemail.class.php:2396
-#: Voicemail.class.php:2404 Voicemail.class.php:2606 functions.inc.php:404
+#: Voicemail.class.php:2169 Voicemail.class.php:2177 Voicemail.class.php:2185
+#: Voicemail.class.php:2193 Voicemail.class.php:2201 Voicemail.class.php:2209
+#: Voicemail.class.php:2217 Voicemail.class.php:2225 Voicemail.class.php:2233
+#: Voicemail.class.php:2241 Voicemail.class.php:2249 Voicemail.class.php:2257
+#: Voicemail.class.php:2265 Voicemail.class.php:2273 Voicemail.class.php:2281
+#: Voicemail.class.php:2289 Voicemail.class.php:2297 Voicemail.class.php:2397
+#: Voicemail.class.php:2405 Voicemail.class.php:2607 functions.inc.php:404
 #: functions.inc.php:408 functions.inc.php:412 page.voicemail.php:571
 #: views/backupsettings.php:41 views/backupsettings.php:58
 #: views/dialplan.php:19 views/dialplan.php:220 views/dialplan.php:247
@@ -1781,7 +1781,7 @@ msgstr ""
 "Kein Name definiert; dies wird auf der Erweiterungen- oder Benutzerseite "
 "konfiguriert."
 
-#: Voicemail.class.php:2051 page.voicemail.php:214 page.voicemail.php:293
+#: Voicemail.class.php:2052 page.voicemail.php:214 page.voicemail.php:293
 msgid ""
 "No. of deleted messages saved per mailbox (can be a number or yes/no, yes "
 "meaning MAXMSG, no meaning 0)."
@@ -1794,7 +1794,7 @@ msgstr ""
 msgid "None"
 msgstr "Keine"
 
-#: ucp/Voicemail.class.php:731
+#: ucp/Voicemail.class.php:743
 msgid "Not Found"
 msgstr "Nicht gefunden"
 
@@ -1844,15 +1844,15 @@ msgstr ""
 "Begrüßung zu lassen, wobei der Anrufer darauf hingewiesen wird, dass "
 "ansonsten auf Voicemail übergegangen wird."
 
-#: Voicemail.class.php:2510
+#: Voicemail.class.php:2511
 msgid "ODBC Storage"
 msgstr "ODBC-Speicher"
 
-#: Voicemail.class.php:2517
+#: Voicemail.class.php:2518
 msgid "ODBC Storage Name"
 msgstr "ODBC-Speichername"
 
-#: Voicemail.class.php:2524
+#: Voicemail.class.php:2525
 msgid "ODBC Table Name"
 msgstr "ODBC-Tabellenname"
 
@@ -1864,11 +1864,11 @@ msgstr "Alt"
 msgid "On"
 msgstr "Ein"
 
-#: Voicemail.class.php:2622
+#: Voicemail.class.php:2623
 msgid "Open Timeout"
 msgstr "Öffnen Zeitüberschreitung"
 
-#: Voicemail.class.php:2210
+#: Voicemail.class.php:2211
 msgid "Operator"
 msgstr "Bediener"
 
@@ -1885,12 +1885,12 @@ msgstr ""
 "Voicemail auf 0 zu drücken, um einen Bediener zu erreichen [standardmäßig "
 "EIN]"
 
-#: Voicemail.class.php:2407 functions.inc.php:553 page.voicemail.php:211
+#: Voicemail.class.php:2408 functions.inc.php:553 page.voicemail.php:211
 #: page.voicemail.php:291
 msgid "Option to attach Voicemails to email."
 msgstr "Option zum Anhängen von Sprachnachrichten an E-Mails."
 
-#: Voicemail.class.php:2580
+#: Voicemail.class.php:2581
 msgid ""
 "Optional flags to pass to the IMAP server in the IMAP mailbox name. For "
 "example, setting this to 'ssl' will enable OpenSSL encryption, assuming the "
@@ -1901,24 +1901,24 @@ msgstr ""
 "ist, wird die OpenSSL-Verschlüsselung aktiviert, unter der Annahme, dass die "
 "IMAP-Bibliotheken mit OpenSSL Support erstellt wurden."
 
-#: Voicemail.class.php:2369
+#: Voicemail.class.php:2370
 msgid "Pager Body"
 msgstr "Pager-Körper"
 
-#: Voicemail.class.php:2383
+#: Voicemail.class.php:2384
 msgid "Pager Date Format"
 msgstr "Pager-Datumsformat"
 
-#: Voicemail.class.php:2036 functions.inc.php:550 page.voicemail.php:520
+#: Voicemail.class.php:2037 functions.inc.php:550 page.voicemail.php:520
 #: ucp/views/vmsettings.php:16
 msgid "Pager Email Address"
 msgstr "Pager-E-Mail-Adresse"
 
-#: Voicemail.class.php:2376
+#: Voicemail.class.php:2377
 msgid "Pager From String"
 msgstr "Pager von String"
 
-#: Voicemail.class.php:2361
+#: Voicemail.class.php:2362
 msgid "Pager Subject"
 msgstr "Pager-Betreff"
 
@@ -1929,21 +1929,21 @@ msgstr ""
 "Pager/mobile E-Mail-Adresse, an die kurze Voicemail-Benachrichtigungen "
 "gesendet werden."
 
-#: Voicemail.class.php:2037 page.voicemail.php:310 ucp/views/vmsettings.php:18
+#: Voicemail.class.php:2038 page.voicemail.php:310 ucp/views/vmsettings.php:18
 msgid ""
 "Pager/mobile email address that short Voicemail notifications are sent to. "
 "Separated by |"
 msgstr ""
 
-#: Voicemail.class.php:2670
+#: Voicemail.class.php:2671
 msgid "Password"
 msgstr "Passwort"
 
-#: Voicemail.class.php:2663
+#: Voicemail.class.php:2664
 msgid "Password Changed"
 msgstr "Passwort geändert"
 
-#: Voicemail.class.php:2649
+#: Voicemail.class.php:2650
 msgid "Password Mismatch"
 msgstr "Passwort stimmt nicht überein"
 
@@ -1951,11 +1951,11 @@ msgstr "Passwort stimmt nicht überein"
 msgid "Password for the voicemail"
 msgstr ""
 
-#: Voicemail.class.php:2113
+#: Voicemail.class.php:2114
 msgid "Pause Keys"
 msgstr "Pause-Tasten"
 
-#: Voicemail.class.php:2267 page.voicemail.php:281
+#: Voicemail.class.php:2268 page.voicemail.php:281
 msgid "Permit finding entries for forward/compose from the directory"
 msgstr ""
 "Das Finden von Einträgen zum Weiterleiten/Erstellen aus dem Verzeichnis "
@@ -1979,7 +1979,7 @@ msgstr "Envelope wiedergeben"
 msgid "Playback"
 msgstr "Wiedergabe"
 
-#: Voicemail.class.php:2691
+#: Voicemail.class.php:2692
 msgid "Please Try Again"
 msgstr "Bitte erneut versuchen"
 
@@ -2003,15 +2003,15 @@ msgid "Please enter a valid Voicemail Password, using digits only"
 msgstr ""
 "Bitte geben Sie ein gültiges Voicemail-Passwort ein, nur Ziffern verwenden"
 
-#: Voicemail.class.php:2162
+#: Voicemail.class.php:2163
 msgid "Poll Frequency"
 msgstr "Abfragefrequenz"
 
-#: Voicemail.class.php:2170
+#: Voicemail.class.php:2171
 msgid "Poll Mailboxes"
 msgstr "Mailboxen abfragen"
 
-#: Voicemail.class.php:2698
+#: Voicemail.class.php:2699
 msgid "Prepend Timeout"
 msgstr "Ansage Zeitüberschreitung"
 
@@ -2065,11 +2065,11 @@ msgstr ""
 msgid "Provide IMAP Voicemail Fields"
 msgstr "IMAP-Voicemail-Felder angeben"
 
-#: Voicemail.class.php:2677
+#: Voicemail.class.php:2678
 msgid "Re-enter Password"
 msgstr "Passwort erneut eingeben"
 
-#: Voicemail.class.php:2629
+#: Voicemail.class.php:2630
 msgid "Read Timeout"
 msgstr "Lesen Zeitüberschreitung"
 
@@ -2082,7 +2082,7 @@ msgstr ""
 "wiedergegeben wird, und kurz nach der Datum- und Zeitangabe der "
 "hinterlassenen Nachricht."
 
-#: Voicemail.class.php:2227 page.voicemail.php:270 page.voicemail.php:312
+#: Voicemail.class.php:2228 page.voicemail.php:270 page.voicemail.php:312
 msgid ""
 "Read back caller's telephone number prior to playing the incoming message, "
 "and just after announcing the date and time the message was left. If not "
@@ -2117,7 +2117,7 @@ msgstr "Aufgezeichnete Namen"
 msgid "Recording..."
 msgstr "Wird aufgezeichnet ..."
 
-#: Voicemail.class.php:2259 page.voicemail.php:317
+#: Voicemail.class.php:2260 page.voicemail.php:317
 msgid "Remind the user that their temporary greeting is set"
 msgstr ""
 "Benutzer daran erinnern, dass seine vorübergehende Begrüßung eingestellt ist"
@@ -2155,17 +2155,17 @@ msgstr "Zeitzonendefinition entfernen"
 msgid "Require From Same %s"
 msgstr "Vom gleichen %s anfordern"
 
-#: Voicemail.class.php:1825
+#: Voicemail.class.php:1826
 msgid "Require From Same Extension[Blank/no to disable,yes for enable]"
 msgstr ""
 "Von der gleichen Nebenstelle erfordern [Leer/Nein zum Deaktivieren, Ja zum "
 "Aktivieren]"
 
-#: Voicemail.class.php:1793
+#: Voicemail.class.php:1794
 msgid "Reset"
 msgstr "Zurücksetzen"
 
-#: Voicemail.class.php:2120
+#: Voicemail.class.php:2121
 msgid "Restart Keys"
 msgstr "Tasten neu starten"
 
@@ -2177,15 +2177,15 @@ msgstr "Erneute Versuche"
 msgid "Return extension details"
 msgstr ""
 
-#: Voicemail.class.php:2106
+#: Voicemail.class.php:2107
 msgid "Reverse Keys"
 msgstr "Reverse Keys"
 
-#: Voicemail.class.php:2218
+#: Voicemail.class.php:2219
 msgid "Review Message"
 msgstr "Nachricht überprüfen"
 
-#: Voicemail.class.php:2305
+#: Voicemail.class.php:2306
 msgid "SMDI Port"
 msgstr "SMDI-Port"
 
@@ -2193,19 +2193,19 @@ msgstr "SMDI-Port"
 msgid "Save Recording"
 msgstr ""
 
-#: Voicemail.class.php:2226
+#: Voicemail.class.php:2227
 msgid "Say CID"
 msgstr "CID sagen"
 
-#: Voicemail.class.php:2234
+#: Voicemail.class.php:2235
 msgid "Say Duration"
 msgstr "Dauer sagen"
 
-#: Voicemail.class.php:2155
+#: Voicemail.class.php:2156
 msgid "Say Duration Minutes"
 msgstr "Dauer in Minuten sagen"
 
-#: Voicemail.class.php:2242
+#: Voicemail.class.php:2243
 msgid "Search Contexts"
 msgstr "Kontexte durchsuchen"
 
@@ -2213,7 +2213,7 @@ msgstr "Kontexte durchsuchen"
 msgid "Second(s)"
 msgstr "Sekunde(n)"
 
-#: Voicemail.class.php:2250
+#: Voicemail.class.php:2251
 msgid "Send Voicemail"
 msgstr "Voicemail senden"
 
@@ -2234,11 +2234,11 @@ msgstr "An Follow-Me senden"
 msgid "Separate options with pipe ( | )%sie: review=yes|maxmessage=60"
 msgstr "Einzelne Optionen mit Leitung ( | )%sie: review=yes|maxmessage=60"
 
-#: Voicemail.class.php:2390
+#: Voicemail.class.php:2391
 msgid "Server Email"
 msgstr "Server E-Mail"
 
-#: Voicemail.class.php:2355
+#: Voicemail.class.php:2356
 msgid ""
 "Set the date format on outgoing mails. Valid arguments can be found on the "
 "strftime(3) man page"
@@ -2246,7 +2246,7 @@ msgstr ""
 "Datumsformat für ausgehende E-Mails festlegen. Gültige Argumente finden Sie "
 "auf der Hautpseite von strftime(3)"
 
-#: Voicemail.class.php:2384
+#: Voicemail.class.php:2385
 msgid ""
 "Set the date format on outgoing pager mails. Valid arguments can be found on "
 "the strftime(3) man page"
@@ -2260,7 +2260,7 @@ msgstr ""
 "Übergeordneten Ordner festlegen (Standardmäßig ist kein übergeordneter "
 "Ordner festgelegt)."
 
-#: Voicemail.class.php:2306
+#: Voicemail.class.php:2307
 msgid "Set to a valid port as specified in smdi.conf"
 msgstr "Einen gültigen Port festlegen, wie in smdi.conf angegeben"
 
@@ -2280,26 +2280,26 @@ msgstr ""
 msgid "Settings"
 msgstr "Einstellungen"
 
-#: Voicemail.class.php:2480
+#: Voicemail.class.php:2481
 msgid "Silence Threshold"
 msgstr "Stummschaltungsschwellenwert"
 
-#: Voicemail.class.php:2481 page.voicemail.php:276
+#: Voicemail.class.php:2482 page.voicemail.php:276
 msgid ""
 "Silence threshold (what we consider silence: the lower, the more sensitive)"
 msgstr ""
 "Stummschaltungsschwellenwert (unter Stummschaltung verstehen wird: je "
 "niedriger, umso empfindlicher)"
 
-#: Voicemail.class.php:2496 Voicemail.class.php:2504
+#: Voicemail.class.php:2497 Voicemail.class.php:2505
 msgid "Skip Milliseconds"
 msgstr "Millisekunden überspringen"
 
-#: Voicemail.class.php:2398
+#: Voicemail.class.php:2399
 msgid "Skip PBX String"
 msgstr "PBX String überspringen"
 
-#: Voicemail.class.php:2399 page.voicemail.php:266
+#: Voicemail.class.php:2400 page.voicemail.php:266
 msgid "Skip the \"[PBX]:\" string from the message title"
 msgstr "\"[PBX]:\" String des Nachrichtentitels überspringen"
 
@@ -2307,7 +2307,7 @@ msgstr "\"[PBX]:\" String des Nachrichtentitels überspringen"
 msgid "Skip to the next message after save/delete."
 msgstr "Nach dem Speichern/Löschen zur nächsten Nachrichten weitergehen."
 
-#: Voicemail.class.php:2299
+#: Voicemail.class.php:2300
 msgid ""
 "Skips to the next message after hitting 7 or 9 to delete/save current "
 "message."
@@ -2315,7 +2315,7 @@ msgstr ""
 "Geht zur nächsten Nachricht über, nachdem 7 oder 9 gedrückt wurde, um die "
 "aktuelle Nachricht zu löschen/zu speichern."
 
-#: Voicemail.class.php:2594
+#: Voicemail.class.php:2595
 msgid ""
 "Some IMAP server implementations store folders under INBOX instead of using "
 "a top level folder (ex. INBOX/Friends). In this case, user imapparentfolder "
@@ -2341,11 +2341,11 @@ msgstr ""
 msgid "Sorry,voicemail does not  exists."
 msgstr ""
 
-#: Voicemail.class.php:2642
+#: Voicemail.class.php:2643
 msgid "Sound Files"
 msgstr "Sounddateien"
 
-#: Voicemail.class.php:2643
+#: Voicemail.class.php:2644
 msgid "Sound files used for Voicemail"
 msgstr "Für Voicemail verwendete Sounddateien"
 
@@ -2353,7 +2353,7 @@ msgstr "Für Voicemail verwendete Sounddateien"
 msgid "Specify in minutes the minimum duration to say. Default is 2 minutes."
 msgstr "Die minimale Sprechdauer in Minuten angeben. Standardmäßig 2 Minuten."
 
-#: Voicemail.class.php:2156
+#: Voicemail.class.php:2157
 msgid ""
 "Specify in minutes the minimum duration to say. Default is 2 minutes. (in "
 "minutes)"
@@ -2361,7 +2361,7 @@ msgstr ""
 "Die minimale Sprechdauer in Minuten angeben. Standardmäßig 2 Minuten. (in "
 "Minuten)"
 
-#: Voicemail.class.php:2421
+#: Voicemail.class.php:2422
 msgid "Specify what command is called for outbound E-mail"
 msgstr "Geben Sie an, wie der Befehl für ausgehende E-Mails lautet"
 
@@ -2369,7 +2369,7 @@ msgstr "Geben Sie an, wie der Befehl für ausgehende E-Mails lautet"
 msgid "Status of the request"
 msgstr ""
 
-#: Voicemail.class.php:2127
+#: Voicemail.class.php:2128
 msgid "Stop Keys"
 msgstr "Tasten stoppen"
 
@@ -2389,7 +2389,7 @@ msgstr "Speichernutzung"
 msgid "Subject sent to pager."
 msgstr "Betreff an Pager gesendet."
 
-#: Voicemail.class.php:1798 page.voicemail.php:672
+#: Voicemail.class.php:1799 page.voicemail.php:672
 msgid "Submit"
 msgstr "Senden"
 
@@ -2424,7 +2424,7 @@ msgstr "TB"
 msgid "Temporary Greeting"
 msgstr "Temporäre Begrüßung"
 
-#: Voicemail.class.php:2258
+#: Voicemail.class.php:2259
 msgid "Temporary Greeting Warn"
 msgstr "Temporäre Begrüßung Warnung"
 
@@ -2446,11 +2446,11 @@ msgstr ""
 msgid "The ADSI Voicemail application version number."
 msgstr "Nummer der Version der VADSI Voicemail-Anwendung."
 
-#: Voicemail.class.php:2313 page.voicemail.php:208
+#: Voicemail.class.php:2314 page.voicemail.php:208
 msgid "The ADSI feature descriptor number to download to"
 msgstr "Die Beschreibungsnummer der ADSI-Funktion, die heruntergeladen wird zu"
 
-#: Voicemail.class.php:2320 page.voicemail.php:209
+#: Voicemail.class.php:2321 page.voicemail.php:209
 msgid "The ADSI security lock code"
 msgstr "Der ADSI-Sicherheitssperrcode"
 
@@ -2467,27 +2467,27 @@ msgstr ""
 "Der Funktionscode, der verwendet wird, um eine Benutzer-Voicemail direkt von "
 "der eigenen Erweiterung aus anzuwählen"
 
-#: Voicemail.class.php:2573
+#: Voicemail.class.php:2574
 msgid "The IMAP password of the user"
 msgstr "Das IMAP-Passwort des Benutzers"
 
-#: Voicemail.class.php:2566
+#: Voicemail.class.php:2567
 msgid "The IMAP username of the mailbox to access"
 msgstr "Der IMAP-Benutzername der Mailbox, auf die zugegriffen werden soll"
 
-#: Voicemail.class.php:2616
+#: Voicemail.class.php:2617
 msgid "The TCP close timeout (in seconds)"
 msgstr "TCP schließen Zeitüberschreitung (in Sekunden)"
 
-#: Voicemail.class.php:2623
+#: Voicemail.class.php:2624
 msgid "The TCP open timeout (in seconds)"
 msgstr "TCP öffnen Zeitüberschreitung (in Sekunden)"
 
-#: Voicemail.class.php:2630
+#: Voicemail.class.php:2631
 msgid "The TCP read timeout (in seconds)"
 msgstr "TCP lesen Zeitüberschreitung (in Sekunden)"
 
-#: Voicemail.class.php:2637
+#: Voicemail.class.php:2638
 msgid "The TCP write timeout (in seconds)"
 msgstr "TCP schreiben Zeitüberschreitung (in Sekunden)"
 
@@ -2504,7 +2504,7 @@ msgstr ""
 "analoge Leitungen verursacht werden. Die Steigerung wird in Dezibel "
 "angegeben und verdoppelt sich alle 3 dB."
 
-#: Voicemail.class.php:2030 page.voicemail.php:216
+#: Voicemail.class.php:2031 page.voicemail.php:216
 msgid "The character set for Voicemail messages"
 msgstr "Der Zeichensatz für Voicemail-Nachrichten"
 
@@ -2512,11 +2512,11 @@ msgstr "Der Zeichensatz für Voicemail-Nachrichten"
 msgid "The default table for ODBC Voicemail storage is voicemessages."
 msgstr "Die Standardtabelle für ODBC-Voicemailspeicher ist voicemessages."
 
-#: Voicemail.class.php:2525
+#: Voicemail.class.php:2526
 msgid "The default table for ODBC voicemail storage is voicemessages."
 msgstr "Die Standardtabelle für ODBC-Voicemailspeicher ist voicemessages."
 
-#: Voicemail.class.php:2044 functions.inc.php:547 ucp/views/vmsettings.php:13
+#: Voicemail.class.php:2045 functions.inc.php:547 ucp/views/vmsettings.php:13
 msgid "The email address that Voicemails are sent to."
 msgstr "Die E-Mail-Adresse, an die Voicemails gesendet werden."
 
@@ -2530,7 +2530,7 @@ msgstr ""
 "Adressen müssen durch Komma und ohne Leerzeichen getrennt werden (z. B.: "
 "first@domain.tld,second@domain.tld,third@domain.tld) "
 
-#: Voicemail.class.php:2341
+#: Voicemail.class.php:2342
 msgid ""
 "The email body. Change the from, body and/or subject, variables: VM_NAME, "
 "VM_DUR, VM_MSGNUM, VM_MAILBOX, VM_CALLERID, VM_CIDNUM, VM_CIDNAME, VM_DATE. "
@@ -2546,7 +2546,7 @@ msgstr ""
 "Sie können mithilfe der Wählplanfunktionen aus zwei Variablen wählen. z. B. "
 "${IF(${ISNULL(${ORIG_VM_DATE})}?${VM_DATE}:${ORIG_VM_DATE})}."
 
-#: Voicemail.class.php:2333
+#: Voicemail.class.php:2334
 msgid "The email subject"
 msgstr "Der E-Mai-Betreff"
 
@@ -2554,7 +2554,7 @@ msgstr "Der E-Mai-Betreff"
 msgid "The extension ID"
 msgstr ""
 
-#: Voicemail.class.php:2587
+#: Voicemail.class.php:2588
 msgid ""
 "The folder in which to store voicemail messages on the IMAP server. By "
 "default, they are stored in INBOX."
@@ -2572,7 +2572,7 @@ msgstr ""
 "Der Name einer Tondatei (der Dateiname muss von einem einfachen "
 "Anführungszeichen umschlossen sein)"
 
-#: Voicemail.class.php:2370
+#: Voicemail.class.php:2371
 msgid ""
 "The pager body. Change the from, body and/or subject, variables: VM_NAME, "
 "VM_DUR, VM_MSGNUM, VM_MAILBOX, VM_CALLERID, VM_CIDNUM, VM_CIDNAME, VM_DATE. "
@@ -2588,7 +2588,7 @@ msgstr ""
 "Sie können mithilfe der Wählplanfunktionen aus zwei Variablen wählen, z. B. "
 "${IF(${ISNULL(${ORIG_VM_DATE})}?${VM_DATE}:${ORIG_VM_DATE})}."
 
-#: Voicemail.class.php:2362
+#: Voicemail.class.php:2363
 msgid "The pager subject"
 msgstr "Der Pager-Betreff"
 
@@ -2607,7 +2607,7 @@ msgstr ""
 "funktioniert und ein Anrufer eine korrekte Nummer wählt und keine Nachricht "
 "bekommt, dass es sich um eine ungültige Nummer handelt."
 
-#: Voicemail.class.php:2518 page.voicemail.php:260
+#: Voicemail.class.php:2519 page.voicemail.php:260
 msgid ""
 "The value of odbcstorage is the database connection configured in res_odbc."
 "conf."
@@ -2650,15 +2650,15 @@ msgstr ""
 "Dies sind die zugeordneten und aktiven Erweiterungen, die diesem Benutzer "
 "zur Steuerung und Bearbeitung in UCP angezeigt werden"
 
-#: Voicemail.class.php:2326
+#: Voicemail.class.php:2327
 msgid "These settings apply to Voicemail Email Configuration"
 msgstr "Diese Einstellungen gelten für die Konfiguration der Voicemail-E-Mail"
 
-#: Voicemail.class.php:2712
+#: Voicemail.class.php:2713
 msgid "These settings apply to context related operations"
 msgstr "Diese Einstellungen gelten für kontextbezogene Vorgänge"
 
-#: Voicemail.class.php:2511 Voicemail.class.php:2531
+#: Voicemail.class.php:2512 Voicemail.class.php:2532
 msgid ""
 "These settings are only applicable when Asterisk is compiled with IMAP "
 "support"
@@ -2718,7 +2718,7 @@ msgstr ""
 "Benutzer kann das Passwort, das Sie hier eingeben, ändern, nachdem er sich "
 "mit einem Telefon im Voicemail-System (*98) angemeldet hat."
 
-#: Voicemail.class.php:2203
+#: Voicemail.class.php:2204
 msgid ""
 "This is the same as Force Name, except for recording greetings. Default is "
 "'No'"
@@ -2749,7 +2749,7 @@ msgstr ""
 msgid "Times to Play Message"
 msgstr "Wie oft die Nachricht wiedergegeben wird"
 
-#: Voicemail.class.php:2134 Voicemail.class.php:2135
+#: Voicemail.class.php:2135 Voicemail.class.php:2136
 msgid "Timezone"
 msgstr "Zeitzone"
 
@@ -2774,7 +2774,7 @@ msgstr "Zeitzone aus Kontext zonemessages.  Irrelevant, falls Envelope=nein."
 msgid "To"
 msgstr "An"
 
-#: Voicemail.class.php:1828
+#: Voicemail.class.php:1829
 msgid "To Disable * in Voicemail Menu use Blank/no  OR yes"
 msgstr ""
 
@@ -2804,7 +2804,7 @@ msgstr "Mittels \"FMextension\" an followme senden"
 msgid "Total"
 msgstr "Insgesamt"
 
-#: Voicemail.class.php:2179
+#: Voicemail.class.php:2180
 msgid "Turn on/off envelope playback before message playback"
 msgstr "Envelope-Wiedergabe vor der Wiedergabe der Nachricht ein-/ausschalten"
 
@@ -2817,7 +2817,7 @@ msgstr ""
 "[Standardmäßig EIN] Dies wirkt sich nicht auf Option 3,3 auf dem erweiterten "
 "Optionenmenü aus."
 
-#: Voicemail.class.php:2235
+#: Voicemail.class.php:2236
 msgid "Turn on/off saying duration information before the message playback."
 msgstr ""
 "Ansagedauerinformationen vor der Wiedergabe der Nachricht ein-/ausschalten."
@@ -2838,7 +2838,7 @@ msgstr "UCP-Nachrichtenbeschränkung"
 msgid "UCP Voicemail is not enabled for this user."
 msgstr ""
 
-#: Voicemail.class.php:1915
+#: Voicemail.class.php:1916
 msgid "Unable to add mailbox!"
 msgstr "Kann keine Mailbox hinzufügen!"
 
@@ -2869,15 +2869,15 @@ msgstr ""
 msgid "Unknown"
 msgstr "Unbekannt"
 
-#: ucp/Voicemail.class.php:666
+#: ucp/Voicemail.class.php:678
 msgid "Unknown Error"
 msgstr "Unbekannter Fehler"
 
-#: ucp/Voicemail.class.php:617
+#: ucp/Voicemail.class.php:629
 msgid "Unsupported file format"
 msgstr "Nicht unterstütztes Dateiformat"
 
-#: ucp/Voicemail.class.php:641 ucp/assets/js/global.js:470
+#: ucp/Voicemail.class.php:653 ucp/assets/js/global.js:470
 msgid "Unsupported file type"
 msgstr "Nicht unterstützter Dateityp"
 
@@ -2909,7 +2909,7 @@ msgstr "Nutzung"
 msgid "Usage Statistics For: "
 msgstr "Nutzungsstatistiken für: "
 
-#: Voicemail.class.php:2266
+#: Voicemail.class.php:2267
 msgid "Use Directory"
 msgstr "Verzeichnis nutzen"
 
@@ -2967,7 +2967,7 @@ msgstr "VM Kontext kann nicht leer sein"
 msgid "VM Options"
 msgstr "VM Optionen"
 
-#: ucp/Voicemail.class.php:434
+#: ucp/Voicemail.class.php:438
 msgid "VMAIL"
 msgstr "VMAIL"
 
@@ -3000,9 +3000,9 @@ msgstr ""
 msgid "VmX Locater&trade;"
 msgstr "VmX Locater&trade;"
 
-#: Voicemail.class.php:899 Voicemail.class.php:2911 functions.inc.php:505
+#: Voicemail.class.php:899 Voicemail.class.php:2912 functions.inc.php:505
 #: install.php:8 ucp/Voicemail.class.php:78 ucp/Voicemail.class.php:193
-#: ucp/Voicemail.class.php:245 views/header.php:2 voicemail.i18n.php:4
+#: ucp/Voicemail.class.php:249 views/header.php:2 voicemail.i18n.php:4
 msgid "Voicemail"
 msgstr "Anrufbeantworter"
 
@@ -3020,15 +3020,15 @@ msgstr ""
 "Automatisches Löschen von Voicemail ist aktiviert. Neue Nachrichten werden "
 "hier nicht angezeigt."
 
-#: Voicemail.class.php:1813 Voicemail.class.php:2746 Voicemail.class.php:2747
+#: Voicemail.class.php:1814 Voicemail.class.php:2747 Voicemail.class.php:2748
 msgid "Voicemail Context"
 msgstr "Voicemail-Kontext"
 
-#: Voicemail.class.php:1819
+#: Voicemail.class.php:1820
 msgid "Voicemail E-Mail"
 msgstr "Voicemail-E-Mail"
 
-#: Voicemail.class.php:1810
+#: Voicemail.class.php:1811
 msgid "Voicemail Enable [Blank to disable]"
 msgstr "Voicemail aktivieren [Freilassen, um zu deaktivieren]"
 
@@ -3036,7 +3036,7 @@ msgstr "Voicemail aktivieren [Freilassen, um zu deaktivieren]"
 msgid "Voicemail Instructions:"
 msgstr "Voicemail-Anweisungen:"
 
-#: ucp/Voicemail.class.php:434
+#: ucp/Voicemail.class.php:438
 msgid "Voicemail Message"
 msgstr "Voicemail-Nachricht"
 
@@ -3044,7 +3044,7 @@ msgstr "Voicemail-Nachricht"
 msgid "Voicemail Module"
 msgstr "Voicemail-Modul"
 
-#: Voicemail.class.php:1822
+#: Voicemail.class.php:1823
 msgid ""
 "Voicemail Options is a pipe-delimited list of options.  Example: attach=no|"
 "delete=no"
@@ -3056,11 +3056,11 @@ msgstr ""
 msgid "Voicemail PIN"
 msgstr "Voicemail-PIN"
 
-#: Voicemail.class.php:1816 functions.inc.php:514 page.voicemail.php:518
+#: Voicemail.class.php:1817 functions.inc.php:514 page.voicemail.php:518
 msgid "Voicemail Password"
 msgstr "Voicemail-Passwort"
 
-#: Voicemail.class.php:1848
+#: Voicemail.class.php:1849
 msgid "Voicemail Password is empty."
 msgstr ""
 
@@ -3076,7 +3076,7 @@ msgstr "Voicemail-PIN"
 msgid "Voicemail Recording Gain"
 msgstr "Voicemail-Lautstärkeerhöhung"
 
-#: ucp/Voicemail.class.php:212
+#: ucp/Voicemail.class.php:216
 msgid "Voicemail Settings"
 msgstr "Voicemail-Einstellungen"
 
@@ -3104,7 +3104,7 @@ msgstr ""
 msgid "Voicemail is not enabled for this extension."
 msgstr ""
 
-#: ucp/Voicemail.class.php:611 ucp/Voicemail.class.php:655
+#: ucp/Voicemail.class.php:623 ucp/Voicemail.class.php:667
 #, php-format
 msgid "Voicemail not moved to %s"
 msgstr "Voicemail nicht zu %s verschoben"
@@ -3113,16 +3113,16 @@ msgstr "Voicemail nicht zu %s verschoben"
 msgid "Voicemail notification"
 msgstr ""
 
-#: ucp/Voicemail.class.php:660
+#: ucp/Voicemail.class.php:672
 #, php-format
 msgid "Voicemail was empty: %s"
 msgstr "Voicemail war leer: %s"
 
-#: Voicemail.class.php:2148
+#: Voicemail.class.php:2149
 msgid "Volume Gain"
 msgstr "Lautstärkeerhöhung"
 
-#: Voicemail.class.php:1525
+#: Voicemail.class.php:1526
 #, php-format
 msgid ""
 "Warning, You are over the max message display amount of %s only %s messages "
@@ -3173,7 +3173,7 @@ msgstr ""
 msgid "Which format of audio file to attach to the email."
 msgstr "Welches Format der Tondatei an die E-Mail angehängt werden soll."
 
-#: Voicemail.class.php:2093
+#: Voicemail.class.php:2094
 msgid ""
 "Which format to attach to the email.  Normally this is the first format "
 "specified in the format parameter above, but this option lets you customize "
@@ -3186,7 +3186,7 @@ msgstr ""
 "Mailboxen gesendet wird. Dies ist nützlich, wenn Windows-Nutzer wav49 "
 "benötigen, aber Linux-Nutzer gsm."
 
-#: Voicemail.class.php:2391 page.voicemail.php:275 page.voicemail.php:316
+#: Voicemail.class.php:2392 page.voicemail.php:275 page.voicemail.php:316
 msgid "Who the e-mail notification should appear to come from"
 msgstr "Der Absender der E-Mail-Benachrichtigung, der angezeigt werden soll"
 
@@ -3194,7 +3194,7 @@ msgstr "Der Absender der E-Mail-Benachrichtigung, der angezeigt werden soll"
 msgid "Work"
 msgstr "Arbeit"
 
-#: Voicemail.class.php:2636
+#: Voicemail.class.php:2637
 msgid "Write Timeout"
 msgstr "Zeitüberschreitung schreiben"
 
@@ -3202,13 +3202,13 @@ msgstr "Zeitüberschreitung schreiben"
 msgid "Year"
 msgstr "Jahr"
 
-#: Voicemail.class.php:2168 Voicemail.class.php:2176 Voicemail.class.php:2184
-#: Voicemail.class.php:2192 Voicemail.class.php:2200 Voicemail.class.php:2208
-#: Voicemail.class.php:2216 Voicemail.class.php:2224 Voicemail.class.php:2232
-#: Voicemail.class.php:2240 Voicemail.class.php:2248 Voicemail.class.php:2256
-#: Voicemail.class.php:2264 Voicemail.class.php:2272 Voicemail.class.php:2280
-#: Voicemail.class.php:2288 Voicemail.class.php:2296 Voicemail.class.php:2396
-#: Voicemail.class.php:2404 Voicemail.class.php:2606 functions.inc.php:403
+#: Voicemail.class.php:2169 Voicemail.class.php:2177 Voicemail.class.php:2185
+#: Voicemail.class.php:2193 Voicemail.class.php:2201 Voicemail.class.php:2209
+#: Voicemail.class.php:2217 Voicemail.class.php:2225 Voicemail.class.php:2233
+#: Voicemail.class.php:2241 Voicemail.class.php:2249 Voicemail.class.php:2257
+#: Voicemail.class.php:2265 Voicemail.class.php:2273 Voicemail.class.php:2281
+#: Voicemail.class.php:2289 Voicemail.class.php:2297 Voicemail.class.php:2397
+#: Voicemail.class.php:2405 Voicemail.class.php:2607 functions.inc.php:403
 #: functions.inc.php:407 functions.inc.php:411 views/backupsettings.php:39
 #: views/backupsettings.php:56 views/dialplan.php:17 views/dialplan.php:218
 #: views/dialplan.php:245 views/quickCreate.php:10 views/ucp_config.php:12
